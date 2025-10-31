@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Frontend Mentor | Product list with cart</title>
+  </head>
+  <body>
+    <div class="container">
+      <main class="products-section">
+        <h1>Desserts</h1>
+        <div class="products-container"></div>
+      </main>
+
+      <aside class="cart">
+        <h2>Your Cart (0)</h2>
+        <div class="cart-empty">
+          <img
+            src="./assets/images/illustration-empty-cart.svg"
+            alt="Empty cart illustration"
+          />
+          <p>Your added items will appear here</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="modal-overlay" id="orderModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <img
+            src="./assets/images/icon-order-confirmed.svg"
+            alt="Order confirmed"
+          />
+          <h2>Order Confirmed</h2>
+          <p>We hope you enjoy your food!</p>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-items" id="modalItems">
+          </div>
+
+          <div class="modal-total">
+            <span>Order Total</span>
+            <span class="modal-total-price" id="modalTotal">$0.00</span>
+          </div>
+        </div>
+
+        <button class="modal-btn" id="startNewOrder">Start New Order</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
